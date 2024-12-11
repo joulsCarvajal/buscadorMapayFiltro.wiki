@@ -85,3 +85,9 @@ Implementación de navegación stack usando @react-navigation/native-stack con t
 
 ![image](https://github.com/user-attachments/assets/88b53e85-a010-4167-bc26-3d231a71506b)
 
+## Casos de prueba a continuación:
+
+1. ( Sobre la UI ) -> https://github.com/joulsCarvajal/buscadorMapayFiltro/wiki/Unit-Test-Screen 
+2. ( Sobre el index ) -> https://github.com/joulsCarvajal/buscadorMapayFiltro/wiki/Unit-Test-SearchIndex
+
+
